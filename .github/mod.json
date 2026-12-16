@@ -1,0 +1,13 @@
+{
+  "id": "barelyprospecting",
+  "name": "Barely Prospecting",
+  "curseforge": {
+    "project_id": 1799887
+  },
+  "selftest": {
+    "task": "runGameTestServer",
+    "args": [
+      "-PdevTools"
+    ]
+  }
+}
