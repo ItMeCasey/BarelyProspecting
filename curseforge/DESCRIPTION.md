@@ -1,5 +1,7 @@
 ![Barely Prospecting](https://raw.githubusercontent.com/ItMeCasey/BarelyProspecting/main/branding/banners/banner.png)
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/VasSfv2TWU) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/barelyprospecting/)
+
 **A hands-on skyblock for Forge and NeoForge: pan silt, crush rubble, soak, fire a crucible and feed a lure, from a bare void island to the End.**
 
 Every step is a hand on a block. You hammer, you hold a tray until a ring closes, you drop an item in a basin and wait, you feed a fire, you feed a lure. Nothing runs on its own, and every result feeds the next step: dirt becomes silt, stone becomes rubble, then grit, then fine grit, and every stage can be panned again for finer finds.
