@@ -1,0 +1,50 @@
+folder: BarelyProspecting
+name: Barely Prospecting
+discord: https://discord.gg/VasSfv2TWU
+wiki: https://itmecasey.com/wiki/barelyprospecting/
+summary: A hands-on skyblock, from a bare void island to the End.
+intro: 'Every step is a hand on a block. Nothing runs on its own, and every result feeds the next step: dirt becomes silt, stone becomes
+  rubble, then grit, and every stage can be panned for finer finds.'
+sections:
+- header: how
+  title: How it works
+  text: '1. Break leaves and dirt for twigs and pebbles. Craft a pick-hammer and a panning tray.
+
+    2. Hammer dirt into silt and pan it for seeds, saplings and flint.
+
+    3. Hammer stone into rubble and grit, and pan for your first copper.
+
+    4. Soak silt in a basin for clay. Fire a crucible and melt rubble into lava.
+
+    5. Feed a lure for the things only a mob drops.
+
+    6. Build the portal. The Nether and the End have new materials, up to netherite scrap.'
+- header: tiers
+  title: Pan tiers
+  text: 'Five trays: wooden, copper, iron, gold and diamond. Each one rolls faster, rolls more often and unlocks rarer finds.'
+- header: features
+  title: Features
+  text: '- A Void Island world type with a tree and a starter chest.
+
+    - Basins, crucibles and lures are shared, so a team uses the same ones.
+
+    - A config for drop rates and a fast mode for modpacks.'
+- header: compat
+  title: Compatibility
+  text: '- BEI, JEI, REI and EMI
+
+    - Show Me What This Is and Jade
+
+    - ModJS scripting'
+faq:
+- - Does it need another mod?
+  - No. Everything listed under Compatibility is optional.
+- - Is the balance final?
+  - No, it is a first pass.
+- - Can I use it in my modpack?
+  - Yes.
+series: Barely
+related:
+- BarelyTinkered
+- BarelyQuesting
+- BarelyPowered
