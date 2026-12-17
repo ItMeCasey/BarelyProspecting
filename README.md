@@ -1,5 +1,7 @@
 # Barely Prospecting
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/VasSfv2TWU) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/barelyprospecting/)
+
 A skyblock progression mod for Forge and NeoForge. You start on a tiny island in the void and refine everything by hand: hammer rubble, pan silt, crush grit and pan it again, soak, fire and feed. Every step is a manual action on a block, and each result feeds the next step.
 
 - **Versions:** Minecraft 26.3, 26.2, 26.1.2, 1.21.1 and 1.20.1, on Forge and NeoForge (ten jars). Version `2026.11.2`.
