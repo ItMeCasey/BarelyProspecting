@@ -116,12 +116,8 @@ configurations {
 }
 def devMods = (project.findProperty("devMods") ?: "").toString().split(",").collect { it.trim() }
 dependencies {
-    if (imcUser && imcPass) {
-        compileOnly "com.itmecasey:bei-api:26.2-neoforge-2026.11.7"
-        compileOnly "com.itmecasey:smwti-api:26.2-neoforge-2026.11.3"
-    } else {
-        compileOnly files('libs/bei-api-26.2-neoforge-2026.11.7.jar', 'libs/smwti-api-26.2-neoforge-2026.11.3.jar')
-    }
+    compileOnly "com.itmecasey:bei-api:26.2-neoforge-2026.11.7"
+    compileOnly "com.itmecasey:smwti-api:26.2-neoforge-2026.11.3"
     compileOnly "curse.maven:jade-324717:8755115"
     if (devMods.contains("jade") || devMods.contains("all")) localRuntime "curse.maven:jade-324717:8755115"
     compileOnly "curse.maven:jei-238222:9352384"

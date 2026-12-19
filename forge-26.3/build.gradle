@@ -120,12 +120,8 @@ configurations {
 }
 def devMods = (project.findProperty("devMods") ?: "").toString().split(",").collect { it.trim() }
 dependencies {
-    if (imcUser && imcPass) {
-        compileOnly "com.itmecasey:bei-api:26.3-forge-2026.11.7"
-        compileOnly "com.itmecasey:smwti-api:26.3-forge-2026.11.3"
-    } else {
-        compileOnly files('libs/bei-api-26.3-forge-2026.11.7.jar', 'libs/smwti-api-26.3-forge-2026.11.3.jar')
-    }
+    compileOnly "com.itmecasey:bei-api:26.3-forge-2026.11.7"
+    compileOnly "com.itmecasey:smwti-api:26.3-forge-2026.11.3"
     if (devMods.contains("bei") || devMods.contains("smwti") || devMods.contains("all")) {
         fileTree("devlibs").matching { include "*.jar" }.each { f -> if ((devMods.contains("bei") && f.name.startsWith("bei-")) || (devMods.contains("smwti") && f.name.startsWith("smwti-")) || devMods.contains("all")) { runtimeOnly files(f) } }
     }
