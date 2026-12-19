@@ -1,6 +1,6 @@
 # Project Status
 <!-- status-format: 1 -->
-Updated: 2026-11-13
+Updated: 2026-12-12
 Summary: Barely Prospecting is built for all ten targets with the full progression, the void-island preset and BEI, JEI, REI, EMI, SMWTI and Jade integrations; the self test passes on all of them and three builds ran a real-client tour and every viewer was opened in a real client.
 Spend: none
 
@@ -45,3 +45,6 @@ Spend: none
 - [x] Wiki draft in the site folder (11 pages incl. generated drop tables); not deployed, PM deploys (w:3)
 - [x] README, CHANGELOG, docs/DESIGN.md, docs/known-gaps.md (w:1)
 - [x] Wiki deploy, CurseForge listing and first release (PM; 2026.11.1 tagged, 10 files uploaded, wiki live, 2026-11-12) (w:2)
+
+## Gallery
+- [x] CurseForge gallery sheets: four 1600x900 sheets in gallery/ (block gallery and machines, stage blocks with the hammer, basin result and lure drops, void island and starter chest), built from a clean NeoForge 26.3 tour and uploaded to the CurseForge Media tab (w:2)
